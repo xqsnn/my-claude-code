@@ -1,0 +1,20 @@
+{
+  "team_name": "default",
+  "members": [
+    {
+      "name": "leader",
+      "role": "leader",
+      "status": "working"
+    },
+    {
+      "name": "Alice",
+      "role": "coder",
+      "status": "shutdown"
+    },
+    {
+      "name": "Bob",
+      "role": "worker",
+      "status": "shutdown"
+    }
+  ]
+}

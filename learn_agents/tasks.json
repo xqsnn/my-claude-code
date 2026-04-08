@@ -1,0 +1,218 @@
+{
+  "goal": "创建测试任务用于系统测试",
+  "status": "running",
+  "task_stats": {
+    "pending": 4,
+    "running": 0,
+    "finished": 1,
+    "failed": 0,
+    "total": 5
+  },
+  "create_at": 1775556906.6268454,
+  "update_at": 1775556907.3086097,
+  "tasks": [
+    {
+      "task_id": "task_001",
+      "title": "编写Python脚本",
+      "description": "创建一个简单的Python脚本，用于计算斐波那契数列的前20个数字",
+      "assigned_to": null,
+      "created_by": "leader",
+      "worktree": "",
+      "status": "finished",
+      "parents": [],
+      "children": [
+        "task_005"
+      ],
+      "retry_count": 0,
+      "max_retries": 2,
+      "create_at": 1775536418.7376952,
+      "started_at": null,
+      "finished_at": 1775556907.3075678,
+      "result": "",
+      "error": null
+    },
+    {
+      "task_id": "task_002",
+      "title": "文件操作测试",
+      "description": "创建一个测试文件，写入一些内容，然后读取并验证内容",
+      "assigned_to": null,
+      "created_by": "leader",
+      "worktree": "",
+      "status": "pending",
+      "parents": [],
+      "children": [
+        "task_005"
+      ],
+      "retry_count": 0,
+      "max_retries": 2,
+      "create_at": 1775536421.7447326,
+      "started_at": null,
+      "finished_at": null,
+      "result": null,
+      "error": null
+    },
+    {
+      "task_id": "task_003",
+      "title": "代码审查测试",
+      "description": "对现有的Python代码进行代码审查，检查是否符合PEP8规范",
+      "assigned_to": null,
+      "created_by": "leader",
+      "worktree": "",
+      "status": "pending",
+      "parents": [],
+      "children": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "create_at": 1775536424.7197545,
+      "started_at": null,
+      "finished_at": null,
+      "result": null,
+      "error": null
+    },
+    {
+      "task_id": "task_004",
+      "title": "前端设计测试",
+      "description": "设计一个简单的登录页面UI，包含用户名、密码输入框和登录按钮",
+      "assigned_to": null,
+      "created_by": "leader",
+      "worktree": "",
+      "status": "pending",
+      "parents": [],
+      "children": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "create_at": 1775536428.6243625,
+      "started_at": null,
+      "finished_at": null,
+      "result": null,
+      "error": null
+    },
+    {
+      "task_id": "task_005",
+      "title": "依赖关系测试",
+      "description": "创建一个有依赖关系的任务，需要等待task_001和task_002完成后才能执行",
+      "assigned_to": null,
+      "created_by": "leader",
+      "worktree": "",
+      "status": "pending",
+      "parents": [
+        "task_001",
+        "task_002"
+      ],
+      "children": [],
+      "retry_count": 0,
+      "max_retries": 2,
+      "create_at": 1775536432.5567355,
+      "started_at": null,
+      "finished_at": null,
+      "result": null,
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "type": "create_task_board",
+      "time": 1775536415.314834
+    },
+    {
+      "type": "task_created",
+      "task_id": "task_001",
+      "time": 1775536418.7376952
+    },
+    {
+      "type": "task_created",
+      "task_id": "task_002",
+      "time": 1775536421.7447326
+    },
+    {
+      "type": "task_created",
+      "task_id": "task_003",
+      "time": 1775536424.7197545
+    },
+    {
+      "type": "task_created",
+      "task_id": "task_004",
+      "time": 1775536428.6243625
+    },
+    {
+      "type": "task_created",
+      "task_id": "task_005",
+      "time": 1775536432.5567355
+    },
+    {
+      "type": "task_worktree_bind",
+      "task_id": "task_001",
+      "time": 1775554727.9779313
+    },
+    {
+      "type": "task_worktree_bind",
+      "task_id": "task_001",
+      "time": 1775555807.2496932
+    },
+    {
+      "type": "task_worktree_bind",
+      "task_id": "task_001",
+      "time": 1775555903.7121375
+    },
+    {
+      "type": "task_worktree_bind",
+      "task_id": "task_001",
+      "time": 1775555972.0342066
+    },
+    {
+      "type": "task_finished",
+      "task_id": "task_001",
+      "time": 1775555972.5620623
+    },
+    {
+      "type": "task_worktree_unbind",
+      "task_id": "task_001",
+      "time": 1775555972.5632305
+    },
+    {
+      "type": "task_worktree_bind",
+      "task_id": "task_001",
+      "time": 1775556273.2470465
+    },
+    {
+      "type": "task_finished",
+      "task_id": "task_001",
+      "time": 1775556326.8856397
+    },
+    {
+      "type": "task_worktree_unbind",
+      "task_id": "task_001",
+      "time": 1775556327.6087074
+    },
+    {
+      "type": "task_worktree_bind",
+      "task_id": "task_001",
+      "time": 1775556837.6631978
+    },
+    {
+      "type": "task_finished",
+      "task_id": "task_001",
+      "time": 1775556837.8988998
+    },
+    {
+      "type": "task_worktree_unbind",
+      "task_id": "task_001",
+      "time": 1775556837.900606
+    },
+    {
+      "type": "task_worktree_bind",
+      "task_id": "task_001",
+      "time": 1775556907.0768948
+    },
+    {
+      "type": "task_finished",
+      "task_id": "task_001",
+      "time": 1775556907.3075678
+    },
+    {
+      "type": "task_worktree_unbind",
+      "task_id": "task_001",
+      "time": 1775556907.3086097
+    }
+  ]
+}

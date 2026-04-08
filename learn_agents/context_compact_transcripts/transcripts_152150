@@ -1,0 +1,83 @@
+[
+  {
+    "role": "user",
+    "content": "测试一下你的压缩功能"
+  },
+  {
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "我来测试一下压缩功能。首先让我查看当前目录结构，然后测试压缩功能。"
+      },
+      {
+        "type": "tool_use",
+        "id": "call_00_vMa5R1A92hXtIWuzZ3Js2mvV",
+        "name": "bash",
+        "input": {
+          "command": "ls -la"
+        }
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": [
+      {
+        "type": "tool_result",
+        "tool_use_id": "call_00_vMa5R1A92hXtIWuzZ3Js2mvV",
+        "content": "'ls' �����ڲ����ⲿ���Ҳ���ǿ����еĳ���\n���������ļ���"
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "content": [
+      {
+        "type": "tool_use",
+        "id": "call_00_vVMqyB2dgCxk5qAIcM1O33q5",
+        "name": "bash",
+        "input": {
+          "command": "dir"
+        }
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": [
+      {
+        "type": "tool_result",
+        "tool_use_id": "call_00_vVMqyB2dgCxk5qAIcM1O33q5",
+        "content": "������ D �еľ�û�б�ǩ��\n �������к��� 5AA8-588F\n\n D:\\01_code\\some_intersting_proj\\learn-claude-code\\learn_agents ��Ŀ¼\n\n2026/03/17  15:07    <DIR>          .\n2026/03/17  15:21    <DIR>          ..\n2026/03/17  15:14             6,253 agent.py\n2026/03/17  15:16    <DIR>          config\n2026/03/17  15:07    <DIR>          context_compact_transcripts\n2026/03/16  21:22    <DIR>          skills\n2026/03/17  15:03             5,160 subagent.py\n2026/03/17  15:21    <DIR>          tools\n2026/03/17  14:51      "
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "现在让我测试压缩功能。我需要使用 `compact` 工具并指定要保留的内容。"
+      },
+      {
+        "type": "tool_use",
+        "id": "call_00_Ui3tF7C6XchRROH1MMpwCvMr",
+        "name": "compact",
+        "input": {
+          "focus": "测试压缩功能：用户要求测试压缩功能，我正在执行这个测试"
+        }
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": [
+      {
+        "type": "tool_result",
+        "tool_use_id": "call_00_Ui3tF7C6XchRROH1MMpwCvMr",
+        "content": "[compacting...]"
+      }
+    ]
+  }
+]

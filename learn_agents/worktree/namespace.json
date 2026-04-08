@@ -1,0 +1,28 @@
+{
+  "worktrees": [
+    {
+      "name": "test_worktree9",
+      "path": "D:\\01_code\\some_intersting_proj\\learn-claude-code\\.worktrees\\test_worktree9",
+      "branch": "wt/test_worktree9",
+      "task_id": "task_001",
+      "status": "active",
+      "created_at": 1775555807.248693
+    },
+    {
+      "name": "test_worktree8",
+      "path": "D:\\01_code\\some_intersting_proj\\learn-claude-code\\.worktrees\\test_worktree8",
+      "branch": "wt/test_worktree8",
+      "task_id": "task_001",
+      "status": "active",
+      "created_at": 1775555903.7071338
+    },
+    {
+      "name": "test_worktree7",
+      "path": "D:\\01_code\\some_intersting_proj\\learn-claude-code\\.worktrees\\test_worktree7",
+      "branch": "wt/test_worktree7",
+      "task_id": "task_001",
+      "status": "active",
+      "created_at": 1775555972.0284133
+    }
+  ]
+}

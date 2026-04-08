@@ -1,0 +1,14 @@
+[project]
+name = "learn-claude-code"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.25.0",
+    "dataclasses",
+    "langsmith>=0.1.0",
+    "logging>=0.4.9.6",
+    "path>=17.1.1",
+    "python-dotenv>=1.0.0",
+    "rich>=14.3.3",
+]
